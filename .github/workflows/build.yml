@@ -15,7 +15,7 @@ jobs:
           java-version: '17'
       - name: Setup Capacitor & Android
         run: |
-          mkdir www && cp index.html www/
+          mkdir www && cp glass_calc_converter.html www/index.html
           npm init -y
           npm install @capacitor/core @capacitor/cli @capacitor/android
           npx cap init "GlassCalc" "com.qumiku.glasscalc" --web-dir=www
